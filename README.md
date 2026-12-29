@@ -6,6 +6,7 @@
 
 - 本仓库：<https://github.com/huixiao666/adgod>
 - 原项目（源码作者）：<https://github.com/IHaveForgetten/AdGod/>
+- 发布下载：[Releases v1.0.0](https://github.com/huixiao666/adgod/releases/tag/v1.0.0)
 
 ## 致谢
 
