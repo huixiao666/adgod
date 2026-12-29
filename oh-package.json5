@@ -1,0 +1,11 @@
+{
+  "modelVersion": "6.0.0",
+  "name": "adgod-harmony",
+  "version": "1.0.0",
+  "description": "AdGod for HarmonyOS: local ad-filtering HTTP proxy that chains with sing-box",
+  "main": "",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {},
+  "devDependencies": {}
+}

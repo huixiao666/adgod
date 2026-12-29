@@ -1,0 +1,22 @@
+{
+  "note": "把 outbound 追加到 outbounds，把 rule 插入到 route.rules 的 sniff/hijack-dns/route-options 之后、业务路由规则之前",
+  "outbound": {
+    "type": "http",
+    "tag": "ADGOD",
+    "server": "127.0.0.1",
+    "server_port": 8888
+  },
+  "routeRule": {
+    "inbound": [
+      "tun-in"
+    ],
+    "outbound": "ADGOD"
+  },
+  "returnInbound": {
+    "type": "mixed",
+    "tag": "mixed-in",
+    "listen": "127.0.0.1",
+    "listen_port": 7890
+  },
+  "adgodUpstream": "127.0.0.1:7890"
+}

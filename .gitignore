@@ -1,0 +1,19 @@
+# HarmonyOS / DevEco Studio
+.hvigor/
+.hvigor-cache/
+.idea/
+.idea-cached/
+.sign/
+local.properties
+oh_modules/
+**/oh_modules/
+build/
+**/build/
+entry/.preview/
+entry/.cxx/
+*.log
+*.hprof
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "AdGod 鸿蒙版广告拦截代理模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "AdGod 本地过滤代理入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "AdGod"
+    }
+  ]
+}

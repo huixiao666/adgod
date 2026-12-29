@@ -1,0 +1,41 @@
+{
+  app: {
+    // 仓库内保持空数组，不内置任何签名材料；对外交付为 unsigned HAP。
+    signingConfigs: [],
+    products: [
+      {
+        name: 'default',
+        compileSdkVersion: '26.0.1',
+        compatibleSdkVersion: '26.0.0',
+        targetSdkVersion: '26.0.0',
+        runtimeOS: 'HarmonyOS',
+        bundleName: 'com.adgod.harmony',
+        versionCode: 1000000,
+        versionName: '1.0.0',
+        signingConfig: 'default',
+      },
+    ],
+    buildModeSet: [
+      {
+        name: 'debug',
+      },
+      {
+        name: 'release',
+      },
+    ],
+  },
+  modules: [
+    {
+      name: 'entry',
+      srcPath: './entry',
+      targets: [
+        {
+          name: 'default',
+          applyToProducts: [
+            'default',
+          ],
+        },
+      ],
+    },
+  ],
+}
